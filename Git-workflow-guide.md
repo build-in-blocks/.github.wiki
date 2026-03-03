@@ -1,7 +1,7 @@
 # Git workflow guide
 
 > [!NOTE]
-> Adopted from @collabocate-osc for use in @build-in-blocks GitHub repositories.
+> Adopted from **@collabocate-osc** for use in **@build-in-blocks** GitHub repositories.
 
 #
 
