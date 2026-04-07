@@ -5,7 +5,7 @@
 
 #
 
-### Table: @build-in-blocks libraries
+### Table: @build-in-blocks framework libraries
 
 The table below shows a list of libraries that make up the **@build-in-blocks** framework. You have option to use them individually or together, depending on your typescript web project's needs. We recommend using them all together for your typescript web project, that way you can build production-ready typescript web apps (or web-based libraries) without your regular javascript/typescript web frameworks, with ease and speed:
 
