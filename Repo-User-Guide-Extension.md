@@ -30,14 +30,14 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 #
 
-### Table: Typescript compatibility
+### Table: Typescript compatibility and usage
 
 > [!NOTE]
-> You only need this table if you are using any @build-in-blocks framework libraries in your typescript web project, without **@build-in-blocks/dev.build** present.
+> If **@build-in-blocks/dev.build** is present, then you DON'T need to install typescript into your web project (this library already does that internally, relative to your web project). You only need this table if you are using any **@build-in-blocks** framework libraries in your typescript web project, without **@build-in-blocks/dev.build** present.
 
-|Typescript version | @build-in-blocks libraries it goes with|
+|Typescript version | Usage in or with @build-in-blocks libraries|
 |:-- |:-- |
-|`typescript@^5.9.3`| <p>@build-in-blocks/**dev.build** `v1.0.0` - `latest`</p> <p>@build-in-blocks/**dev.resources** `v1.0.0` - `latest`</p> <p>@build-in-blocks/**dev.setup** `v1.0.0` - `latest`</p>|
+|`typescript@^5.9.3`| <p>This `typescript` version is already included in this **@build-in-blocks** library. No need to install `typescript` in your web project, if this **@build-in-blocks** library is present: </p> <ul><li>@build-in-blocks/**dev.build** `v1.0.0` - `latest`</li></ul> <p>You'll need to install this `typescript` version in your web project if @build-in-blocks/**dev.build** is not present:</p> <ul><li>@build-in-blocks/**dev.resources** `v1.0.0` - `latest`</li><li>@build-in-blocks/**dev.setup** `v1.0.0` - `latest`</li></ul>|
 
 
 
