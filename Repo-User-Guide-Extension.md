@@ -1,7 +1,7 @@
 # General user guide for @build-in-blocks framework libraries
 
 > [!NOTE]
-> This guide is an extension of (and should be used alongside) the `docs.users/README.md` found in each of the **@build-in-blocks** framework's libraries listed below.
+> This guide is an extension of (and should be used alongside) the `docs.users/README.md` found in each of the **@build-in-blocks** framework libraries listed below.
 
 #
 
@@ -15,9 +15,34 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 |@build-in-blocks/dev.resources|[npm pkg - @build-in-blocks/dev.resources](https://www.npmjs.com/package/@build-in-blocks/dev.resources) | [GH repo - @build-in-blocks/dev.resources](https://github.com/build-in-blocks/dev.resources)|
 |@build-in-blocks/dev.setup|[npm pkg - @build-in-blocks/dev.setup](https://www.npmjs.com/package/@build-in-blocks/dev.setup) | [GH repo - @build-in-blocks/dev.setup](https://github.com/build-in-blocks/dev.setup)|
 
+> [!NOTE]
+> More **@build-in-blocks** framework libraries will be added to this table, once they've been published. You can follow the development, sprint and release planning here: https://github.com/orgs/build-in-blocks/projects/2/views/6
+>
+> You are welcome to propose what could be included in a subsequent sprint or release. If you'd like that, please open a new ticket at: https://github.com/build-in-blocks/product-issue-reports/issues
+>
+> If you'd like to contribute to code, documentation etc. to **@build-in-blocks** framework, visit the `docs.contributors/README.md` found inside the GitHub repo of the **@build-in-blocks** framework library that you are interested in contributing to.
+
 #
 
 ### As `devDependency` or `dependency`?
 
 **@build-in-blocks** framework libraries that have `dev.` in their name are only useful for local development, and should only be installed as a `devDependency` in your **web app**. If you are using a particular `dev.` package to build a **library** you wish to publish, and your library's end users will need to access that `dev.` packages' functionality or interface, in this case you will need to install it as a `dependency` instead.
+
+<!--
+
+#
+
+### Table: Typescript compatibility
+
+The table below show the typescript compa
+
+|| | |
+|:-- |:-- |:-- |
+|| | |
+|| | |
+|| | |
+
+-->
+
+
 
