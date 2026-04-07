@@ -37,7 +37,7 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 |Typescript version | Usage in or with @build-in-blocks libraries|
 |:-- |:-- |
-|`typescript@^5.9.3`| <p>This `typescript` version is already included in this **@build-in-blocks** library. No need to install `typescript` in your web project, if this **@build-in-blocks** library is present: </p> <ul><li>@build-in-blocks/**dev.build** `v1.0.0` - `latest`</li></ul> <p>You'll need to install this `typescript` version in your web project if @build-in-blocks/**dev.build** is not present:</p> <ul><li>@build-in-blocks/**dev.resources** `v1.0.0` - `latest`</li><li>@build-in-blocks/**dev.setup** `v1.0.0` - `latest`</li></ul>|
+|`typescript@^5.9.3`| <p>This `typescript` version is already included in this **@build-in-blocks** library. No need to install `typescript` in your web project, if this **@build-in-blocks** library is present: </p> <ul><li>@build-in-blocks/**dev.build** `v1.0.0` - `latest`</li></ul> <p>You'll need to install this `typescript` version in your web project if it uses any, some, or all of the **@build-in-blocks** libraries below, but @build-in-blocks/**dev.build** is not present:</p> <ul><li>@build-in-blocks/**dev.resources** `v1.0.0` - `latest`</li><li>@build-in-blocks/**dev.setup** `v1.0.0` - `latest`</li></ul>|
 
 
 
