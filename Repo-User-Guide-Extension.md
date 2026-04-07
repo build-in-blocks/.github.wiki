@@ -28,21 +28,18 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 **@build-in-blocks** framework libraries that have `dev.` in their name are only useful for local development, and should only be installed as a `devDependency` in your **web app**. If you are using a particular `dev.` package to build a **library** you wish to publish, and your library's end users will need to access that `dev.` packages' functionality or interface, in this case you will need to install it as a `dependency` instead.
 
-<!--
-
 #
 
 ### Table: Typescript compatibility
 
-The table below show the typescript compa
+> [!NOTE]
+> You only need this table if you are using any @build-in-blocks framework libraries in your typescript web project, without **@build-in-blocks/dev.build** present.
 
-|| | |
-|:-- |:-- |:-- |
-|| | |
-|| | |
-|| | |
+|Typescript version | @build-in-blocks libraries it goes with|
+|:-- |:-- |
+|`typescript@^5.9.3`| <p>@build-in-blocks/**dev.build** `v1.0.0` - `latest`</p> <p>@build-in-blocks/**dev.resources** `v1.0.0` - `latest`</p> <p>@build-in-blocks/**dev.setup** `v1.0.0` - `latest`</p>|
 
--->
+
 
 
 
