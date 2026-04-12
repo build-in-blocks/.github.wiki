@@ -1,7 +1,7 @@
 # General user guide for @build-in-blocks framework libraries
 
 > [!NOTE]
-> This guide is an extension of (and should be used alongside) the `docs.users/README.md` found in each of the **@build-in-blocks** framework libraries listed below.
+> This guide is an extension of (and should be used alongside) the `docs.users/README.md` found inside (the GitHub repo of) each of the **@build-in-blocks** framework libraries listed below.
 
 #
 
