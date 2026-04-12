@@ -38,7 +38,7 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 ### Table: Complete & stable feature set
 
-|Complete feature set |Libraries to be used together | Compatible `Typescript` version|Supported `Node.js` versions |
+|Framework version |@build-in-blocks Libraries included |Compatible `Typescript` version|Supported `Node.js` versions |
 |:-- |:-- |:-- |:-- |
 |**@build-in-blocks** `0.1` (MVP) | Development ongoing. Info will be added here as soon as it is available. | Development ongoing. Info will be added here as soon as it is available. |Development ongoing. Info will be added here as soon as it is available. |
 |**@build-in-blocks** `0.0` (MVP) |<ol><li>@build-in-blocks/**dev.build** `v1.0.5`</li> <li>@build-in-blocks/**dev.setup** `v1.0.5`</li> <li>@build-in-blocks/**dev.resources** `v1.0.4`</li></ol> |`typescript@^5.9.3` |Node.js `v20.x`, `v22.x`, `v24.x` and `v25.x` |
