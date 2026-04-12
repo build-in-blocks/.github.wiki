@@ -36,6 +36,15 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 #
 
+### Table: Complete feature set
+
+|Complete feature set |Library versions to be used together | Compatible `Typescript` version|Supported `Node.js` versions |
+|:-- |:-- |:-- |:-- |
+|**@build-in-blocks** `0.1` (MVP) | |`typescript@^5.9.3` | |
+|**@build-in-blocks** `0.0` (MVP) | |`typescript@^5.9.3` | |
+
+#
+
 ### Table: Typescript compatibility and usage
 
 > [!NOTE]
