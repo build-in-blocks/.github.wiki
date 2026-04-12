@@ -30,6 +30,12 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 #
 
+### Why use `--save-exact` flag when installing?
+
+**@build-in-blocks** framework libraries use semver versioning system i.e. `vX.X.X`, but even though it's just a bug fix we release, it's possible that it may cause breaking changes in **Windows OS** (Note: **Mac OS** and **Linux** usually don't have such issues). If you fall into the category of users that are likely to have such issues, using `--save-exact` can be helpful to prevent issues in the apps that you build using **@build-in-blocks** framework libraries.
+
+#
+
 ### Table: Typescript compatibility and usage
 
 > [!NOTE]
