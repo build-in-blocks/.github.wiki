@@ -9,11 +9,11 @@
 
 The table below shows a list of libraries that make up the **@build-in-blocks** framework. You have option to use them individually or together, depending on your typescript web project's needs. We recommend using them all together for your typescript web project, that way you can build production-ready typescript web apps (or web-based libraries) without your regular javascript/typescript web frameworks, with ease and speed:
 
-|@build-in-blocks libraries|npm package links |GitHub repo links |
+|@build-in-blocks libraries |GitHub repo links |npm package links |
 |:-- |:-- |:-- |
-|@build-in-blocks/dev.build|[npm pkg - @build-in-blocks/dev.build](https://www.npmjs.com/package/@build-in-blocks/dev.build) | [GH repo - @build-in-blocks/dev.build](https://github.com/build-in-blocks/dev.build)|
-|@build-in-blocks/dev.resources|[npm pkg - @build-in-blocks/dev.resources](https://www.npmjs.com/package/@build-in-blocks/dev.resources) | [GH repo - @build-in-blocks/dev.resources](https://github.com/build-in-blocks/dev.resources)|
-|@build-in-blocks/dev.setup|[npm pkg - @build-in-blocks/dev.setup](https://www.npmjs.com/package/@build-in-blocks/dev.setup) | [GH repo - @build-in-blocks/dev.setup](https://github.com/build-in-blocks/dev.setup)|
+|@build-in-blocks/dev.build |[GH repo - @build-in-blocks/dev.build](https://github.com/build-in-blocks/dev.build) |[npm pkg - @build-in-blocks/dev.build](https://www.npmjs.com/package/@build-in-blocks/dev.build) |
+|@build-in-blocks/dev.resources |[GH repo - @build-in-blocks/dev.resources](https://github.com/build-in-blocks/dev.resources) |[npm pkg - @build-in-blocks/dev.resources](https://www.npmjs.com/package/@build-in-blocks/dev.resources) |
+|@build-in-blocks/dev.setup |[GH repo - @build-in-blocks/dev.setup](https://github.com/build-in-blocks/dev.setup) |[npm pkg - @build-in-blocks/dev.setup](https://www.npmjs.com/package/@build-in-blocks/dev.setup) |
 
 > [!NOTE]
 > More **@build-in-blocks** framework libraries will be added to this table, once they've been published. You can follow the development, sprint and release planning here: https://github.com/orgs/build-in-blocks/projects/2/views/6
