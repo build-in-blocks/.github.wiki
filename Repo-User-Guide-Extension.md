@@ -38,6 +38,12 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 ### Table: Complete & stable feature set
 
+> [!TIP]
+> The "complete feature set" table below groups well tested **@build-in-blocks** framework libraries, that you can use together to build your apps and/or libraries. The exact versions specified here are guaranteed to work on all 3 OS: `Mac`, `Linux` and `Windows`.
+
+> [!NOTE]
+> Regardless of the Operating System (OS) that you are using, installing **@build-in-blocks** framework libraries with `--save-exact` flag applies here. 
+
 |Framework version |@build-in-blocks Libraries included |Compatible `Typescript` version|Supported `Node.js` versions |
 |:-- |:-- |:-- |:-- |
 |**@build-in-blocks** `0.1` (MVP) | Development ongoing. Info will be added here as soon as it is available. | Development ongoing. Info will be added here as soon as it is available. |Development ongoing. Info will be added here as soon as it is available. |
