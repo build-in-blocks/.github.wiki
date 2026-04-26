@@ -11,6 +11,7 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 |@build-in-blocks libraries |GitHub repo links |npm package links |
 |:-- |:-- |:-- |
+|@build-in-blocks/dom.autoquery |[GH repo - @build-in-blocks/dom.autoquery](https://github.com/build-in-blocks/dom.autoquery) |[npm pkg - @build-in-blocks/dom.autoquery](https://www.npmjs.com/package/@build-in-blocks/dom.autoquery) |
 |@build-in-blocks/dev.build |[GH repo - @build-in-blocks/dev.build](https://github.com/build-in-blocks/dev.build) |[npm pkg - @build-in-blocks/dev.build](https://www.npmjs.com/package/@build-in-blocks/dev.build) |
 |@build-in-blocks/dev.setup |[GH repo - @build-in-blocks/dev.setup](https://github.com/build-in-blocks/dev.setup) |[npm pkg - @build-in-blocks/dev.setup](https://www.npmjs.com/package/@build-in-blocks/dev.setup) |
 |@build-in-blocks/dev.resources |[GH repo - @build-in-blocks/dev.resources](https://github.com/build-in-blocks/dev.resources) |[npm pkg - @build-in-blocks/dev.resources](https://www.npmjs.com/package/@build-in-blocks/dev.resources) |
