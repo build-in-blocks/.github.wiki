@@ -7,7 +7,7 @@
 
 ### What's Build in Blocks?
 
-**Build in Blocks** is a framework consisting of a group of libraries with in-built intelligence that tracks the state of your app's code resources (web, mobile, desktop). It uses this dynamic data to intuitively deliver highly performant and accessible applications, saving engineers and R&D teams significant time and drastically reducing the high costs associated with app maintenance and upgrades. Its structured environment also eliminates expensive "trial-and-error" loops that drive up AI token usage costs. Not anti-AI, just that by default it's goal is to be powerful and offer the needed enhanced capabilities for your app's needs, with or without AI.
+**Build in Blocks** is a framework consisting of a group of libraries with in-built intelligence that tracks the state of your app's code resources (web, mobile, desktop). It uses this dynamic data to intuitively deliver highly performant and accessible applications, saving engineers and R&D teams significant time and drastically reducing the high costs associated with app maintenance and upgrades. Its structured environment also eliminates expensive "trial-and-error" loops that drive up AI token usage costs. Not anti-AI, just that by default it's goal is to be powerful and to offer enhanced capabilities needed to keep your app constantly ready for change, with or without AI.
 
 #
 
