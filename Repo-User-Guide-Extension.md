@@ -6,8 +6,10 @@
 #
 
 ### What's Build in Blocks?
-
+For now, **Build in Blocks** is a vanilla javascript/typescript web application development framework. There's more to come i.e. it will use the dynamic data from your app to intuitively deliver highly performant and accessible applications, saving engineers and R&D teams significant time and drastically reducing the high costs associated with app maintenance and upgrades. Also working towards a structured environment that eliminates expensive "trial-and-error" loops that drive up AI token usage costs. Not anti-AI, just that by default it's goal is to be powerful and to offer enhanced capabilities needed to keep your app constantly ready for change, with or without AI.
+<!--
 **Build in Blocks** is a framework consisting of a group of libraries with in-built intelligence that tracks the state of your app's code resources (web, mobile, desktop). It uses this dynamic data to intuitively deliver highly performant and accessible applications, saving engineers and R&D teams significant time and drastically reducing the high costs associated with app maintenance and upgrades. Its structured environment also eliminates expensive "trial-and-error" loops that drive up AI token usage costs. Not anti-AI, just that by default it's goal is to be powerful and to offer enhanced capabilities needed to keep your app constantly ready for change, with or without AI.
+-->
 
 #
 
@@ -17,10 +19,10 @@ The table below shows a list of libraries that make up the **@build-in-blocks** 
 
 |@build-in-blocks libraries |Description |GitHub repo links |NPM package links |
 |:-- |:-- |:-- |:-- |
-|@build-in-blocks/dom.autoquery |Intuitive accessibility-oriented DOM manipulation library |[GH repo - @build-in-blocks/dom.autoquery](https://github.com/build-in-blocks/dom.autoquery) |[npm pkg - @build-in-blocks/dom.autoquery](https://www.npmjs.com/package/@build-in-blocks/dom.autoquery) |
 |@build-in-blocks/dev.build |Production and development webpack bundler build setup |[GH repo - @build-in-blocks/dev.build](https://github.com/build-in-blocks/dev.build) |[npm pkg - @build-in-blocks/dev.build](https://www.npmjs.com/package/@build-in-blocks/dev.build) |
 |@build-in-blocks/dev.setup |Typescript development environment & CI/CD setup |[GH repo - @build-in-blocks/dev.setup](https://github.com/build-in-blocks/dev.setup) |[npm pkg - @build-in-blocks/dev.setup](https://www.npmjs.com/package/@build-in-blocks/dev.setup) |
 |@build-in-blocks/dev.resources |Shared blocks framework TS code development library |[GH repo - @build-in-blocks/dev.resources](https://github.com/build-in-blocks/dev.resources) |[npm pkg - @build-in-blocks/dev.resources](https://www.npmjs.com/package/@build-in-blocks/dev.resources) |
+|@build-in-blocks/dom.autoquery |Intuitive accessibility-oriented DOM manipulation library |[GH repo - @build-in-blocks/dom.autoquery](https://github.com/build-in-blocks/dom.autoquery) |[npm pkg - @build-in-blocks/dom.autoquery](https://www.npmjs.com/package/@build-in-blocks/dom.autoquery) |
 
 > [!NOTE]
 > More **@build-in-blocks** framework libraries will be added to this table, once they've been published. You can follow the development, sprint and release planning here: https://github.com/orgs/build-in-blocks/projects/2/views/6
